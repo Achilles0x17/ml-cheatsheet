@@ -59,6 +59,9 @@ y = data['Price']
 # Features (X)
 feature_names = ['Rooms', 'Bathroom', 'Landsize', 'Lattitude', 'Longtitude']
 X = data[feature_names]
+
+# Use .copy() if you'll modify X later, so changes don't touch `data` (avoids SettingWithCopyWarning)
+X = data[feature_names].copy()
 ```
 
 ## Splitting Data
